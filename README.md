@@ -5,7 +5,7 @@
 I am a passionate researcher and Chartered Engineer with strong interests in Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Biomedical Engineering, Wearable Sensing, and Smart Healthcare Technologies. I am interested in developing practical engineering and AI-based solutions for healthcare, intelligent sensing, and interdisciplinary research.
 
 - 🔬 I’m currently engaged in research related to **AI/ML, Biomedical Engineering, Computer Vision, Wearable Sensing, and Smart Healthcare**
-- 👨‍💻 My Portfolio [[https://thathsarananayakkara.com))
+- 👨‍💻 My Portfolio [https://thathsarananayakkara.com))
 - 📄 My CV [https://thathsaralabs.github.io/CV/CV_Thathsara.pdf](https://thathsaralabs.github.io/CV/CV_Thathsara.pdf)
 - 📫 How to reach me [**thathsarananayakkara@gmail.com**](mailto:thathsarananayakkara@gmail.com)
 
