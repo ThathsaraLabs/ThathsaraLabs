@@ -50,7 +50,7 @@ I'm always interested in exciting research and engineering collaborations. If yo
 - **Email**: [thathsarananayakkara@gmail.com](mailto:thathsarananayakkara@gmail.com)
 - **LinkedIn**: [My LinkedIn Profile](https://www.linkedin.com/in/thathsarananayakkara/)
 - **Google Scholar**: [My Google Scholar Profile](https://scholar.google.com/citations?user=hhZY3vsAAAAJ&hl=en)
-- **Portfolio**: [My Portfolio](https://sites.google.com/view/thathsara/home)
+- **Portfolio**: [My Portfolio](https://thathsarananayakkara.com)
 
 ## Support 💖
 
